@@ -190,3 +190,9 @@ On pushes to the default branch (and on tags), it builds and publishes:
 - `ghcr.io/<repo-owner>/keycloak-auth-gateway:sha-<commit>`
 
 You can also run the workflow manually with `workflow_dispatch`.
+
+## License
+
+Original work in this repository is licensed under the
+[GNU Affero General Public License, version 3 only](LICENSE) (`AGPL-3.0-only`).
+Third-party materials and files with separate license notices retain their own terms.
